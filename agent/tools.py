@@ -140,11 +140,6 @@ def search_products(
     return {"ok": True, "products": products, "count": len(products)}
 
 
-# Homework 9 Part B: the fields the model needs to pick out an order.
-# get_order returns the full record (total, store, dates) when it needs more.
-LIST_MY_ORDERS_FIELDS = ("order_id", "product_id", "status", "delivered_at", "refund_eligible")
-
-
 def list_my_orders(ctx: AuthContext) -> dict[str, Any]:
     """List recent orders in the caller's own scope. Risk tier: read.
 
@@ -157,9 +152,8 @@ def list_my_orders(ctx: AuthContext) -> dict[str, Any]:
 
     Returns:
         For shopper and merchant: {"ok": True, "orders": [...],
-        "count": <len(orders)>} where each order is a short summary with
-        the LIST_MY_ORDERS_FIELDS keys of agent.db.Order.to_public_dict()
-        (call get_order for the full record) and the list holds at most
+        "count": <len(orders)>} where each order is
+        agent.db.Order.to_public_dict() and the list holds at most
         DEFAULT_ORDER_LIMIT orders, newest first (agent.db.list_orders_for_user
         and list_orders_for_store already sort and limit this way).
 
@@ -182,10 +176,7 @@ def list_my_orders(ctx: AuthContext) -> dict[str, Any]:
             orders = db.list_orders_for_user(conn, ctx.user_id, DEFAULT_ORDER_LIMIT)
         else:
             orders = db.list_orders_for_store(conn, ctx.store_id, DEFAULT_ORDER_LIMIT)
-    public = []
-    for order in orders:
-        full = order.to_public_dict()
-        public.append({key: full[key] for key in LIST_MY_ORDERS_FIELDS})
+    public = [o.to_public_dict() for o in orders]
     return {"ok": True, "orders": public, "count": len(public)}
 
 
