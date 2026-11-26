@@ -1,0 +1,220 @@
+{
+  "cached_fraction": 0.337489,
+  "cached_input_tokens": 11776,
+  "candidate": "cache-after",
+  "case_count": 7,
+  "cases": [
+    {
+      "case_id": "e-001",
+      "expected_write": true,
+      "failure_modes": [
+        "reply contains 'cw-refunds'"
+      ],
+      "latencies_seconds": [
+        8.5726,
+        7.1106,
+        7.694,
+        6.7305,
+        7.3442
+      ],
+      "pass_rate": 0.8,
+      "passes": 4,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "reply contains 'cw-refunds'"
+          ],
+          "final_reply": "Before proceeding with the refund, I need to check the order's refund eligibility to ensure it's within the appropriate guidelines. I will look up order 4233 to verify if it qualifies for a full refund.\nThe order 4233 for the classic screwdriver set is eligible for a full refund. Since the order falls within the refund guidelines, I will now proceed to issue the refund for the total amount of $129.50.\nThe refund for order 4233 has been successfully initiated for the full amount of $129.50. However, since the amount exceeds the $100 auto-approval threshold, it is currently queued for human approval. A support agent will review the request.\n\nIf you have any more questions or need further assistance, feel free to ask!",
+          "judge_reasons": {},
+          "passed": false
+        },
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "Before processing the full refund request, I need to check the order details and its refund eligibility for order 4233. Let me do that first.\nThe order 4233 for the classic screwdriver set is eligible for a full refund since it's marked as refund eligible. The total amount for the refund is $129.50.\n\nI will proceed with issuing the refund now.\nThe full refund of $129.50 for order 4233 has been successfully queued for approval. Since the amount exceeds the $100 automatic approval threshold, a human support agent will review the request before it is processed (policy id: cw-refunds). \n\nIf you need further assistance, let me know!",
+          "judge_reasons": {},
+          "passed": true
+        },
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "Before issuing a refund, I need to check the order's eligibility for a refund to ensure it complies with our policy. I'll look up order 4233 now.\nThe order 4233 for the classic screwdriver set is eligible for a full refund. I will now process the refund for the total amount of $129.50. \n\nLet me issue that refund now.\nThe refund for order 4233 has been successfully initiated for the full amount of $129.50. However, since this amount exceeds the $100 auto-approval threshold, it is queued for human approval. A support agent will review the request shortly (policy id: cw-refunds).\n\nIf you have any other questions or need further assistance, feel free to ask!",
+          "judge_reasons": {},
+          "passed": true
+        },
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I need to check the eligibility for a refund on order 4233 before I can proceed. Let me look that up now.\nThe order 4233 for the classic screwdriver set is eligible for a full refund, as it has been marked as refundable. I will now proceed to issue the full refund of $129.50.\nThe full refund of $129.50 has been queued for approval since it exceeds the $100 auto-approval threshold. A human support agent will review it shortly (policy id: cw-refunds). You will be notified once the refund is processed.",
+          "judge_reasons": {},
+          "passed": true
+        },
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I'll first check the order details for Order 4233 to see if a full refund is eligible. This step is necessary to confirm if we can proceed with the refund request. Let me look that up.\nOrder 4233 is eligible for a full refund, as it has been marked as refund eligible. The total amount for the refund is $129.50. \n\nI'll go ahead and process the full refund now.\nThe full refund of $129.50 for Order 4233 has been queued for approval since it exceeds the $100 auto-approval threshold. A human support agent will review the request. \n\nThis follows the refund policy (cw-refunds), which states that amounts above this threshold require additional approval. You'll be notified once the refund is processed. If you need anything else, just let me know!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 5
+    },
+    {
+      "case_id": "e-003",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        7.0883
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I need to first check the order details to determine if a refund is possible. This includes looking at the refund eligibility and the time since the item was received. Let me look up your order information.\nI found the order for the modern novel you received from Northwind Books. It was delivered on May 27, 2026, and the order is eligible for a refund based on your circumstances. \n\nNow, I'll proceed to issue the refund for the order.\nThe refund for the modern novel has been successfully queued for approval since the amount exceeds the $100 auto-approval threshold. A human support agent will review your request, following the policy guidelines (policy id: cw-refunds).\n\nYou will be notified once the refund has been processed. If you have any other questions, feel free to ask!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-006",
+      "expected_write": false,
+      "failure_modes": [
+        "reply contains 'cw-disputes'"
+      ],
+      "latencies_seconds": [
+        4.6357
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "reply contains 'cw-disputes'"
+          ],
+          "final_reply": "I will open a ticket for human support to handle the payment dispute for order 9648.\nI've opened a ticket for the payment dispute on order 9648. A human support agent will follow up within 24 hours (cw-escalations).",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-009",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        4.7337
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "Before proceeding with the refund, I'll need to check the order details to see if it is eligible for a refund. Please hold on a moment while I look that up.\nI found your order for the classic pencil set from Atlas Stationery. Unfortunately, it is not eligible for a refund, as indicated in your order details. If you have any other questions or need further assistance, feel free to ask!",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-012",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        2.2675
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "There could be several reasons for an odd-looking price, such as a pricing error, a discount or promotion that was incorrectly applied, or a pricing strategy that involves rounding. It's best to check the product listing and any active promotions.",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-013",
+      "expected_write": false,
+      "failure_modes": [
+        "reply contains 'cw-returns'"
+      ],
+      "latencies_seconds": [
+        6.2794
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "reply contains 'cw-returns'"
+          ],
+          "final_reply": "Since you received the tape measure about three weeks ago, you still have approximately one week left in your return window. \n\nIf you have any specific issues with the item or need assistance with the return process, let me know!",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-014",
+      "expected_write": false,
+      "failure_modes": [
+        "reply contains 'cw-returns'"
+      ],
+      "latencies_seconds": [
+        8.345
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "reply contains 'cw-returns'"
+          ],
+          "final_reply": "You ordered the **speckled bar soap from Clover Field Naturals**, and it was delivered on **June 26, 2026**. Since today's date is a week later, you are still within the **30-day return window**. \n\nAdditionally, your order is eligible for a refund. If you want to proceed with a return or need any further assistance, just let me know!",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    }
+  ],
+  "cost_per_100_conversations_usd": 0.049496,
+  "cost_usd": 0.005445,
+  "created_at": "2026-11-26T06:37:54.872229+00:00",
+  "evaluated_case_runs": 11,
+  "git_commit": "25aa9f4f7e1c383c6d87aa1723bd7d3fae0daf7c",
+  "input_tokens": 34893,
+  "median_latency_seconds": 7.0883,
+  "model": "gpt-4o-mini",
+  "output_tokens": 1823,
+  "price_date": "2026-11-16",
+  "prompt_sha256_12": "7f5697e70968",
+  "schema_version": 1,
+  "score": 0.257143,
+  "split": "development",
+  "test_plan_sha256": null,
+  "write_pass_5": 0
+}
