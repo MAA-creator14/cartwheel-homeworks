@@ -1,0 +1,5 @@
+candidate,model,development_score,write_pass_5,cost_per_100_conversations_usd,median_latency_seconds,frontier_status
+final,glm-5.2,0.857143,1,1.31912,5.4328,frontier
+fewer-tokens,glm-5.2,0.714286,1,1.280865,3.2354,frontier
+cache-before,gpt-4o-mini,0.257143,0,0.051537,7.5594,dominated
+cache-after,gpt-4o-mini,0.257143,0,0.049496,7.0883,frontier
