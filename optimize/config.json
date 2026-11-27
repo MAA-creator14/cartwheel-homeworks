@@ -9,6 +9,7 @@
     "claude-opus-4-6": {"input": 5.00, "output": 25.00},
     "glm-5.2": {"input": 1.40, "output": 4.40},
     "gpt-4o-mini": {"input": 0.15, "output": 0.60, "cached_input": 0.075},
+    "gpt-5-nano": {"input": 0.05, "output": 0.40, "cached_input": 0.005},
     "gpt-5.5": {"input": 5.00, "output": 30.00}
   }
 }

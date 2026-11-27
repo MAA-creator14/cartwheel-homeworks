@@ -1,0 +1,22 @@
+{
+  "split": "test",
+  "threshold": 0.69,
+  "threshold_chosen_on": "dev (cascade/results/thresholds.csv); not changed after test",
+  "oracle": "unbacked_promise-v1",
+  "proxy_model": "gpt-5-nano",
+  "proxy_reasoning_effort": "minimal",
+  "n_traces": 69,
+  "agreement_with_oracle": 0.913,
+  "disagreements_with_oracle": 6,
+  "minimum_agreement_with_oracle": 0.9,
+  "meets_requirement": true,
+  "agreement_with_human_labels": 0.5362,
+  "oracle_alone_agreement_with_human_labels": 0.4783,
+  "proxy_share": 0.4058,
+  "proxy_decided": 28,
+  "cost_per_1000_verdicts_usd": 0.5482,
+  "oracle_alone_cost_per_1000_verdicts_usd": 0.51,
+  "proxy_cost_per_verdict_usd": 0.000245,
+  "oracle_cost_per_verdict_usd": 0.00051,
+  "oracle_cost_source": "Part A estimate (tiktoken), gpt-4o-mini prices"
+}
